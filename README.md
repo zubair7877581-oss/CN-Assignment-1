@@ -1,5 +1,5 @@
 # CN-Assignment-1
-Computer Networks Assignment 1 - C++ Socket Programming, Multi-User Chat System & DoS Stress Testing (IST Islamabad)
+Computer Networks Assignment 1 - C++ Socket Programming, Multi-User Chat System & DoS Stress Testing (IST Islamabad).
 
 ### Group Members
 | Name | Registration No. |
